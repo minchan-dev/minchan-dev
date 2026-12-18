@@ -22,7 +22,7 @@
 - 더욱 참신한 프로젝트를 하기 위해 탐색하고 있어요.
 
 ### 요즘 만드는 것
-- \[비공개\]
+- 고민 중
 
 ### 만든 것
 | 프로젝트 | 설명 |
@@ -30,14 +30,14 @@
 | [나만의 폰트 만들기](https://fontmaker.minchan.app/) | 한글 298자를 그리면 11172자를 조합해서 폰트 파일로 생성해주는 서비스예요. 내 손글씨를 화면 속에서도 만나고 싶을 때 쓰면 좋아요. |
 | [QR Code 생성기](https://qr.minchan.app) | QR Code 생성 사이트예요. 광고 없이 개성적인 QR Code를 디자인/다운로드 할 수 있어요. |
 | [IDea](https://idea.minchan.app/) | 인스타그램 아이디 추천 사이트예요. 이름과 생일만 넣으면 멋있는 아이디를 추천해줘요. |
-| [아스키 트리](https://tree.minchan.app/) | 텍스트로만 이루어잔 아스키 트리예요. 4가지 유형의 트리와 캐롤로 크리스마스를 기다릴 수 있어요. |
+| [아스키 트리](https://tree.minchan.app/) | 텍스트로만 이루어진 아스키 트리예요. 4가지 유형의 트리와 캐롤로 크리스마스를 기다릴 수 있어요. |
 
 ### 기술 스택
 <p>
   <img src="https://skillicons.dev/icons?i=py,js,html,css,c,cpp,flutter,dart&perline=9" alt="Languages">
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=cloudflare,vercel,docker,linux,ubuntu,git,github&perline=9" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=cloudflare,docker,linux,ubuntu,git,github&perline=9" alt="Tools">
 </p>
 
 
@@ -47,4 +47,4 @@
   <img alt="contribution snake" src="https://raw.githubusercontent.com/minchan-dev/minchan-dev/output/snake.svg">
 </picture>
 
-> ## 마지막 업데이트: 2026.11.28.(토) 17:33
+> ## 마지막 업데이트: 2026.12.18.(토) 16:21
