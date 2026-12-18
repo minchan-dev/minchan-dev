@@ -47,4 +47,4 @@
   <img alt="contribution snake" src="https://raw.githubusercontent.com/minchan-dev/minchan-dev/output/snake.svg">
 </picture>
 
-> ## 마지막 업데이트: 2026.12.18.(토) 16:21
+> ## 마지막 업데이트: 2026.12.18.(금) 16:21
